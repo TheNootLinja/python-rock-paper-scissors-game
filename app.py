@@ -29,3 +29,6 @@ elif user_choice == "Scissors":
         print("Paper. You win!")
     elif computer_choice == 3:
         print("Scissors. Tied!")
+
+else:
+    print(user_choice + ' is not a valid choice. Try again!')
