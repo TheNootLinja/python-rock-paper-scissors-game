@@ -1,4 +1,5 @@
 import random
+import sys
 
 keep_playing = True
 
@@ -36,5 +37,12 @@ while keep_playing:
 
     else:
         print(user_choice + ' is not a valid choice. Try again!')
-
+    print("")
+    print("Would you like to play again?")
+    print("Y or N")
+    want_to_keep_playing = input()
+    if want_to_keep_playing == "Y":
+        keep_playing = True
+    elif want_to_keep_playing == "N":
+        keep_playing = False
 
