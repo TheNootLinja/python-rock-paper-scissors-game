@@ -4,10 +4,12 @@ keep_playing = True
 player_score = 0
 computer_score = 0
 
+
 def print_score():
     print("Current score")
     print("You: ", player_score)
     print("Computer: ", computer_score)
+
 
 while keep_playing:
     print("Rock, Paper, or Scissors?")
@@ -17,7 +19,7 @@ while keep_playing:
     # 1 = Rock
     # 2 = Paper
     # 3 = Scissors
-    
+
     match user_choice:
         case "Rock":
             if computer_choice == 1:
@@ -58,6 +60,24 @@ while keep_playing:
                 print("Scissors. Tied!")
                 print_score()
 
+    # Code above was able to be refactored into the following with chat bots help.
+    # Need to read the refactor and if understood, implement here.
+    # match user_choice:
+    #     case "Rock" | "Paper" | "Scissors":
+    #         names = {1: "Rock", 2: "Paper", 3: "Scissors"}
+    #         beats = {"Rock": "Scissors", "Paper": "Rock", "Scissors": "Paper"}
+    #         computer_name = names[computer_choice]
+    #         print(f"{computer_name}. ", end="")
+    #         if computer_name == user_choice:
+    #             print("Tied!")
+    #         elif beats[user_choice] == computer_name:
+    #             print("You Win!")
+    #             player_score += 1
+    #         else:
+    #             print("You Lose!")
+    #             computer_score += 1
+    #         print_score()
+
         case _:
             print(user_choice + ' is not a valid choice. Try again!')
     print("")
@@ -68,4 +88,3 @@ while keep_playing:
         keep_playing = True
     elif want_to_keep_playing == "N":
         keep_playing = False
-
